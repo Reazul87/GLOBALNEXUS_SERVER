@@ -4,11 +4,12 @@
   "description": "A modern web platform where users can manage exports, browse global products, and import any product into their personal My Imports section with one click. Clean UI, real-time sync, and secure user data.",
   "main": "index.js",
   "scripts": {
+    "dev":"nodemon index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Reazul87/GlobalNexus-Backend.git"
+    "url": "https://github.com/Reazul87/GlobalNexus-Server.git"
   },
   "keywords": [
     "GlobalNexus-Backend"
@@ -16,9 +17,9 @@
   "author": "MD. REAZUL HASAN",
   "license": "Apache-2.0",
   "bugs": {
-    "url": "https://github.com/Reazul87/GlobalNexus-Backend/issues"
+    "url": "https://github.com/Reazul87/GlobalNexus-Server/issues"
   },
-  "homepage": "https://github.com/Reazul87/GlobalNexus-Backend#readme",
+  "homepage": "https://github.com/Reazul87/GlobalNexus-Server#readme",
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
